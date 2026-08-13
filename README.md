@@ -9,8 +9,16 @@ High-performance Python API wrapper for bulk Bitrix24 REST exchange.
 
 This is the same project previously published under `leshchenko1979/fast_bitrix24`. The old GitHub URL is a public 404; PyPI is the stable pointer.
 
+## fast-mcp-telegram
+
+Telegram MCP gateway for AI agents: 8 tools, multi-tenant HTTP/stdio, MTProto User API.
+
+- GitHub: https://github.com/alexeyleshchenko/fast-mcp-telegram
+- PyPI: https://pypi.org/project/fast-mcp-telegram/ (`pip install fast-mcp-telegram` or `uvx --from fast-mcp-telegram`)
+
+This is the same project previously published under `leshchenko1979/fast-mcp-telegram`. The old GitHub URL is a public 404; PyPI is the stable pointer.
+
 ## Other public work
 
-- [fast-mcp-telegram](https://github.com/alexeyleshchenko/fast-mcp-telegram) — Telegram MCP gateway
 - [pdf-extract](https://github.com/alexeyleshchenko/pdf-extract) — PDF text extraction
 - [ai-gateway](https://github.com/alexeyleshchenko/ai-gateway) — OpenAI-compatible API gateway
